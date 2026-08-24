@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #ffffff;
+    --foreground: #0a0a0a;
+  }
+
+  .dark {
+    --background: #0a0a0a;
+    --foreground: #fafafa;
+  }
+
+  body {
+    @apply bg-white text-gray-900 dark:bg-gray-950 dark:text-gray-100;
+  }
+
+  ::selection {
+    @apply bg-blue-100 dark:bg-blue-900/40;
+  }
+}
+
+@layer components {
+  .tool-card {
+    @apply bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl shadow-sm;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium rounded-lg transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 dark:focus:ring-offset-gray-950 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 px-4 py-2 bg-gray-100 hover:bg-gray-200 dark:bg-gray-800 dark:hover:bg-gray-700 text-gray-700 dark:text-gray-300 text-sm font-medium rounded-lg transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-offset-2 dark:focus:ring-offset-gray-950;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 px-3 py-1.5 text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 hover:bg-gray-100 dark:hover:bg-gray-800 text-sm font-medium rounded-lg transition-colors duration-150;
+  }
+
+  .textarea-code {
+    @apply w-full font-mono text-sm bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-lg p-4 resize-none focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-600;
+  }
+
+  .input-base {
+    @apply w-full text-sm bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-700 rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent text-gray-900 dark:text-gray-100 placeholder-gray-400 dark:placeholder-gray-600;
+  }
+
+  .section-title {
+    @apply text-xl font-semibold text-gray-900 dark:text-gray-100 mb-3;
+  }
+
+  .prose-content {
+    @apply text-gray-600 dark:text-gray-400 leading-relaxed;
+  }
+
+  .badge-valid {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 bg-green-50 dark:bg-green-950 text-green-700 dark:text-green-400 text-xs font-medium rounded-full border border-green-200 dark:border-green-800;
+  }
+
+  .badge-invalid {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 bg-red-50 dark:bg-red-950 text-red-700 dark:text-red-400 text-xs font-medium rounded-full border border-red-200 dark:border-red-800;
+  }
+
+  .badge-warning {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 bg-amber-50 dark:bg-amber-950 text-amber-700 dark:text-amber-400 text-xs font-medium rounded-full border border-amber-200 dark:border-amber-800;
+  }
+
+  .diff-added {
+    @apply bg-green-50 dark:bg-green-950/40 text-green-800 dark:text-green-300 border-l-2 border-green-500;
+  }
+
+  .diff-removed {
+    @apply bg-red-50 dark:bg-red-950/40 text-red-800 dark:text-red-300 border-l-2 border-red-500;
+  }
+
+  .diff-unchanged {
+    @apply text-gray-600 dark:text-gray-400;
+  }
+
+  .markdown-preview h1 { @apply text-2xl font-bold mt-4 mb-3 text-gray-900 dark:text-gray-100; }
+  .markdown-preview h2 { @apply text-xl font-semibold mt-4 mb-2 text-gray-900 dark:text-gray-100; }
+  .markdown-preview h3 { @apply text-lg font-semibold mt-3 mb-2 text-gray-900 dark:text-gray-100; }
+  .markdown-preview h4 { @apply text-base font-semibold mt-3 mb-2 text-gray-900 dark:text-gray-100; }
+  .markdown-preview p { @apply text-sm leading-relaxed mb-3 text-gray-700 dark:text-gray-300; }
+  .markdown-preview ul { @apply list-disc pl-5 mb-3 text-sm text-gray-700 dark:text-gray-300; }
+  .markdown-preview ol { @apply list-decimal pl-5 mb-3 text-sm text-gray-700 dark:text-gray-300; }
+  .markdown-preview li { @apply mb-1; }
+  .markdown-preview a { @apply text-blue-600 dark:text-blue-400 hover:underline; }
+  .markdown-preview code { @apply font-mono text-xs px-1.5 py-0.5 rounded bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200; }
+  .markdown-preview pre { @apply rounded-lg p-3 mb-3 overflow-auto bg-gray-50 dark:bg-gray-900 border border-gray-200 dark:border-gray-800; }
+  .markdown-preview pre code { @apply bg-transparent p-0 text-xs; }
+  .markdown-preview blockquote { @apply border-l-2 border-gray-300 dark:border-gray-700 pl-3 italic text-gray-500 dark:text-gray-400 mb-3; }
+  .markdown-preview hr { @apply my-4 border-gray-200 dark:border-gray-800; }
+  .markdown-preview img { @apply max-w-full rounded-md my-3; }
+  .markdown-preview strong { @apply font-semibold text-gray-900 dark:text-gray-100; }
+  .markdown-preview em { @apply italic; }
+  .markdown-preview del { @apply line-through text-gray-400; }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { @apply bg-gray-300 dark:bg-gray-700 rounded-full; }
+::-webkit-scrollbar-thumb:hover { @apply bg-gray-400 dark:bg-gray-600; }
