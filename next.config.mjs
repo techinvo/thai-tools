@@ -1,5 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Served under dev-tools-hub.website/th via rewrite from the main site
+  basePath: '/th',
+
   // Strict mode for better development experience
   reactStrictMode: true,
 

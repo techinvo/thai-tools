@@ -4,7 +4,7 @@ import FAQSection from '@/components/FAQSection'
 import AdPlaceholder from '@/components/AdPlaceholder'
 import { tools } from '@/lib/tools'
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://th.dev-tools-hub.website'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://dev-tools-hub.website/th'
 
 export const metadata = {
   title: 'ToolThai - รวมเครื่องมือออนไลน์ฟรี สำหรับคนไทย',

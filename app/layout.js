@@ -22,7 +22,7 @@ const mono = JetBrains_Mono({
   weight: ['400', '500'],
 })
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://th.dev-tools-hub.website'
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://dev-tools-hub.website/th'
 
 export const metadata = {
   metadataBase: new URL(siteUrl),

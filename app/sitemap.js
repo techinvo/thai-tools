@@ -1,7 +1,7 @@
 import { tools } from '@/lib/tools'
 
 export default function sitemap() {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://th.dev-tools-hub.website'
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://dev-tools-hub.website/th'
   const lastModified = '2026-08-24'
 
   return [
