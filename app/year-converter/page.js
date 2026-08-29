@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import YearConverterTool from '@/components/yearconv/YearConverterTool'
 import ToolPageLayout from '@/components/ToolPageLayout'
 import { buildMetadata } from '@/lib/seo'
@@ -50,12 +51,12 @@ const seoContent = (
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
         {[
           [2569, 2026], [2568, 2025], [2543, 2000], [2500, 1957],
-          [2475, 1932], [2325, 1782], [2400, 1857], [2560, 2017],
+          [2475, 1932], [2530, 1987], [2540, 1997], [2560, 2017],
         ].map(([be, ad]) => (
-          <div key={be} className="tool-card p-3 text-center">
+          <Link key={be} href={`/year-converter/${be}`} className="tool-card p-3 text-center hover:border-blue-400 transition-colors">
             <p className="text-sm font-semibold text-gray-900 dark:text-gray-100">พ.ศ. {be}</p>
             <p className="text-xs text-gray-500 dark:text-gray-400">= ค.ศ. {ad}</p>
-          </div>
+          </Link>
         ))}
       </div>
     </section>

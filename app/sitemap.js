@@ -29,5 +29,12 @@ export default function sitemap() {
       changeFrequency: 'monthly',
       priority: 0.9,
     })),
+    // หน้าแปลงปีรายปี (programmatic): /year-converter/2400 ... /year-converter/2620
+    ...Array.from({ length: 2620 - 2400 + 1 }, (_, i) => 2400 + i).map((be) => ({
+      url: `${baseUrl}/year-converter/${be}`,
+      lastModified,
+      changeFrequency: 'yearly',
+      priority: 0.6,
+    })),
   ]
 }
